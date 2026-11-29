@@ -1,0 +1,2 @@
+# proyekpertama
+ntah apa
